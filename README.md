@@ -17,3 +17,12 @@ cd shopfast-ai-recommender-ep3
 
 # 2. Levantar servicios con Docker Compose
 docker-compose up --build -d
+
+Endpoints Principales
+GET /api/v1/recommendations/{user_id} — Retorna Top-10 productos recomendados con score de afinidad.
+
+POST /api/v1/interactions — Publica interacción en cola de RabbitMQ (HTTP 202).
+
+GET /api/v1/metrics/business — Métricas de conversión y latencia para dashboard.
+
+GET /api/v1/health — Estado operativo de SageMaker, Redis, RabbitMQ y MySQL.
