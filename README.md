@@ -12,7 +12,7 @@ Sistema empresarial de recomendación de productos en tiempo real para e-commerc
 ## Despliegue Rápido con Docker
 ```bash
 # 1. Clonar repositorio
-git clone [https://github.com/andymachuca/shopfast-ai-recommender-ep3.git](https://github.com/andymachuca/shopfast-ai-recommender-ep3.git)
+git clone https://github.com/andymachuca/shopfast-ai-recommender-ep3.git
 cd shopfast-ai-recommender-ep3
 
 # 2. Levantar servicios con Docker Compose
